@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T09:10:00+09:00",
+  "updatedAt": "2026-11-29T11:45:33+09:00",
   "brief": "오늘은 비서실 모니터링 화면을 정리하고, 남은 일감과 토큰 잔여를 한 번 훑어요.",
   "boost": {
     "claude": false
@@ -67,6 +67,15 @@
       "done": true,
       "date": "11.29",
       "source": "chat"
+    },
+    {
+      "id": "chat-1129-parenting-blog-v2",
+      "title": "육아지원금 블로그 글 발행",
+      "owner": "pickle",
+      "done": true,
+      "date": "11.29",
+      "source": "chat",
+      "url": "https://blog.naver.com/zero2three/224496761271"
     },
     {
       "id": "chat-1129-brandconnect",
