@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T11:45:33+09:00",
+  "updatedAt": "2026-11-29T13:46:52+09:00",
   "brief": "오늘은 비서실 모니터링 화면을 정리하고, 남은 일감과 토큰 잔여를 한 번 훑어요.",
   "boost": {
     "claude": false
@@ -60,6 +60,15 @@
     }
   ],
   "tasks": [
+    {
+      "id": "chat-1129-aseul-blog",
+      "title": "스타필드 수원 어슬청담 블로그 글 발행",
+      "owner": "pickle",
+      "done": true,
+      "date": "11.29",
+      "source": "chat",
+      "url": "https://blog.naver.com/zero2three/224496870763"
+    },
     {
       "id": "chat-1129-parenting-calendar",
       "title": "육아지원금 캘린더 배포 및 블로그 초안 작성",
